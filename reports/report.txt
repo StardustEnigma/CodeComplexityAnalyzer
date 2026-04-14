@@ -1,0 +1,53 @@
+============================================================
+  CODE COMPLEXITY ANALYZER - REPORT
+  File    : sample.py
+  Source  : local
+  Date    : 2026-04-12 13:13:57
+============================================================
+
+SUMMARY METRICS
+---------------
+Total Lines        : 57
+Code Lines         : 47
+Comment Lines      : 1
+Blank Lines        : 9
+Comment Ratio      : 1.75%
+Functions Found    : 4
+Classes Found      : 1
+Quality Score      : 38 / 100  [Poor]
+
+NUMPY STATISTICS (Cyclomatic Complexity)
+-----------------------------------------
+Mean CC            : 5.5
+Std Deviation      : 3.84
+90th Percentile    : 9.8
+Outlier Functions  : calculate_stats (CC=11)
+
+FUNCTION BREAKDOWN
+------------------
+Function                      Lines   CC    Params  Rating
+------------------------------------------------------------
+DataProcessor.__init__            2    1      2    Low   
+DataProcessor.clean_values        9    3      1    Low   
+load_data                        15    7      7    Medium
+calculate_stats                  20   11      1    High  
+
+ISSUES DETECTED
+---------------
+[ERROR] Bare except clause detected - catch specific exception types
+[WARN] global keyword usage detected
+[WARN] Mutable global variable 'global_data' detected
+[STYLE] range(len(x)) detected - prefer enumerate(x)
+[WARN] load_data has too many parameters (7)
+[WARN] calculate_stats has high cyclomatic complexity (CC=11)
+[DOCS] Comment ratio below 10% - add comments/docstrings
+
+CHARTS SAVED
+------------
+  C:\Users\Atharva\PycharmProjects\PLProject\charts\complexity_bar.png
+  C:\Users\Atharva\PycharmProjects\PLProject\charts\metrics_heatmap.png
+
+============================================================
+  Report saved to : reports/report.txt
+  Run logged to   : reports/history.log
+============================================================
